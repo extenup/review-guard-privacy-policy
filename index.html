@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Review Guard for GitHub Privacy Policy</title>
+    <style>
+      :root { color-scheme: light dark; font-family: system-ui, -apple-system, sans-serif; }
+      body { margin: 0; background: #f5f7fb; color: #172033; }
+      main { max-width: 780px; margin: 0 auto; padding: 56px 24px 80px; }
+      article { padding: 38px; border: 1px solid #d9e0eb; border-radius: 22px; background: #fff; box-shadow: 0 14px 36px rgba(23, 32, 51, .08); }
+      h1 { margin: 0 0 8px; font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.035em; }
+      h2 { margin-top: 30px; font-size: 1.15rem; }
+      p { line-height: 1.65; }
+      code { padding: .1em .35em; border-radius: 5px; background: rgba(148, 163, 184, .18); }
+      .date { color: #64748b; }
+      @media (prefers-color-scheme: dark) { body { background: #0f172a; color: #e2e8f0; } article { background: #172033; border-color: #334155; } .date { color: #94a3b8; } }
+    </style>
+  </head>
+  <body>
+    <main><article>
+      <h1>Review Guard for GitHub Privacy Policy</h1>
+      <p class="date">Effective August 18, 2026 · Version 0.1.0</p>
+      <p>Review Guard for GitHub has one purpose: on a GitHub pull request's Files changed page, warn before you submit an Approve review while any changed file is still marked "Not Viewed," and offer to jump to the first one instead.</p>
+      <h2>Data processed</h2>
+      <p>The extension reads two things already visible in GitHub's own page: which review option (Comment, Approve, or Request changes) is selected in GitHub's own review dialog, and the "Viewed" / "Not Viewed" state GitHub already displays next to each changed file. Both are website content already rendered by GitHub for the signed-in user; the extension does not request, decode, or infer anything beyond what is on the page.</p>
+      <p>The extension does not read file contents, diffs, comments, commit data, account identity, cookies, or login state.</p>
+      <h2>Storage, transmission, and sharing</h2>
+      <p>All processing happens locally in the active browser tab. Review Guard does not collect, transmit, sell, share, or retain the review selection, file names, viewed state, or any other page data. It has no developer-operated server, analytics, advertising, account system, OAuth integration, network requests, or remote code.</p>
+      <h2>What the warning does</h2>
+      <p>When it detects an Approve submission with unreviewed files, the extension shows a local on-page warning with two choices: "Review remaining files," which clicks GitHub's own Cancel control and scrolls to the first unreviewed file, or "Approve anyway," which resubmits the same review GitHub was about to process. Both actions only replay GitHub's own controls; the extension never submits a review, comment, or approval on its own.</p>
+      <h2>Site access</h2>
+      <p>The extension runs only on <code>github.com</code> pull request pages (URLs matching <code>github.com/*/*/pull/*</code>). It requests no other site access, no <code>activeTab</code>, and no background or storage permissions.</p>
+      <h2>Retention and deletion</h2>
+      <p>The extension keeps no database, history, or stored settings. Its only state is an in-memory flag that exists for a fraction of a second while it lets a user-confirmed "Approve anyway" click through; nothing is written to disk. Closing the tab or navigating away discards everything.</p>
+      <h2>Changes</h2>
+      <p>If a future version changes how data is processed, this policy and Chrome Web Store disclosures will be updated before that version is distributed.</p>
+      <h2>Contact</h2>
+      <p>For privacy or support questions, use the developer contact address shown on the extension's Chrome Web Store listing.</p>
+    </article></main>
+  </body>
+</html>
